@@ -5,7 +5,7 @@
     "location": "Hendon",
     "price": 25,
     "space": 5,
-    "image": "math.png"
+    "image": "math.jpg"
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "location": "Colindale",
     "price": 20,
     "space": 5,
-    "image": "art.png"
+    "image": "art.jpg"
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "location": "Finchley",
     "price": 30,
     "space": 5,
-    "image": "science.png"
+    "image": "science.jpg"
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "location": "Wood Green",
     "price": 35,
     "space": 5,
-    "image": "coding.png"
+    "image": "coding.jpg"
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "location": "Hendon",
     "price": 28,
     "space": 5,
-    "image": "music.png"
+    "image": "music.jpg"
   },
   {
     "id": 6,
@@ -45,7 +45,7 @@
     "location": "Southgate",
     "price": 22,
     "space": 5,
-    "image": "drama.png"
+    "image": "drama.jpg"
   },
   {
     "id": 7,
@@ -53,7 +53,7 @@
     "location": "Edmonton",
     "price": 18,
     "space": 5,
-    "image": "football.png"
+    "image": "football.jpg"
   },
   {
     "id": 8,
@@ -61,7 +61,7 @@
     "location": "Colindale",
     "price": 15,
     "space": 5,
-    "image": "chess.png"
+    "image": "chess.jpg"
   },
   {
     "id": 9,
@@ -69,7 +69,7 @@
     "location": "Finchley",
     "price": 24,
     "space": 5,
-    "image": "dance.png"
+    "image": "dance.jpg"
   },
   {
     "id": 10,
@@ -77,6 +77,6 @@
     "location": "Wood Green",
     "price": 32,
     "space": 5,
-    "image": "photography.png"
+    "image": "photography.jpg"
   }
 ]
